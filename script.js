@@ -28,4 +28,35 @@
     const label = document.querySelector(`[data-phone-label="${key}"]`);
     if (label) label.textContent = phone || "Номер добавим после подтверждения";
   });
+  async function loadImageFromParts(name, partCount, selector, alt) {
+    const image = document.querySelector(selector);
+    if (!image) return;
+    try {
+      const paths = Array.from({length: partCount}, (_, index) =>
+        `assets/image-parts/${name}-${String(index + 1).padStart(2, "0")}.b64`
+      );
+      const parts = await Promise.all(paths.map(async path => {
+        const response = await fetch(path, {cache: "force-cache"});
+        if (!response.ok) throw new Error(`Image segment unavailable: ${path} (${response.status})`);
+        return (await response.text()).trim();
+      }));
+      const encoded = parts.join("");
+      image.alt = alt;
+      image.src = `data:image/webp;base64,${encoded}`;
+      image.classList.add("image-ready");
+    } catch (error) {
+      console.error(`Could not load ${name} image`, error);
+      image.classList.add("image-unavailable");
+    }
+  }
+
+  loadImageFromParts(
+    "product", 5, '[data-image="product"]',
+    "Комплект ETERNAL GLOW — колье, серьги, кольцо и браслет"
+  );
+  loadImageFromParts(
+    "logo", 2, '[data-image="logo"]',
+    "Официальный логотип Fotimaxon Diamond"
+  );
+
 })();
