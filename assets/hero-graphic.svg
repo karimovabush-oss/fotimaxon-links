@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" preserveAspectRatio="xMidYMid slice">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#174a3b"/><stop offset=".48" stop-color="#06251e"/><stop offset="1" stop-color="#020e0b"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#d7bb7b" stop-opacity=".5"/><stop offset="1" stop-color="#d7bb7b" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0ba"/><stop offset=".3" stop-color="#b88a43"/><stop offset=".55" stop-color="#f7df9f"/><stop offset="1" stop-color="#765023"/></linearGradient>
+ <linearGradient id="velvet" x2=".9" y2="1"><stop stop-color="#1a5946"/><stop offset=".5" stop-color="#073326"/><stop offset="1" stop-color="#021b15"/></linearGradient>
+ <linearGradient id="gem" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#b7d5cb"/><stop offset=".65" stop-color="#f8f0db"/><stop offset="1" stop-color="#9b895d"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="42"/></filter>
+</defs>
+<rect width="900" height="1200" fill="url(#bg)"/>
+<ellipse cx="240" cy="300" rx="330" ry="380" fill="#2d8669" opacity=".28" filter="url(#blur)"/>
+<ellipse cx="700" cy="900" rx="320" ry="270" fill="url(#glow)" filter="url(#blur)"/>
+<path d="M-80 180Q170 20 260 220T590 270T980 100" fill="none" stroke="#23654f" stroke-width="95" opacity=".45"/>
+<path d="M-100 970Q150 760 360 960T800 960T1010 820" fill="none" stroke="url(#velvet)" stroke-width="170"/>
+<path d="M-40 1010Q170 830 360 1015T820 1000" fill="none" stroke="#d5b979" stroke-opacity=".55" stroke-width="2"/>
+<path d="M80 90Q450 20 830 120M60 1100Q440 1160 850 1060" fill="none" stroke="#d7bd83" stroke-opacity=".22" stroke-width="2"/>
+<!-- diamond ring -->
+<g transform="translate(455 615) rotate(-17)">
+ <ellipse cx="0" cy="160" rx="215" ry="82" fill="none" stroke="#090e0c" stroke-width="48" opacity=".5"/>
+ <ellipse cx="0" cy="140" rx="205" ry="78" fill="none" stroke="url(#gold)" stroke-width="35"/>
+ <ellipse cx="0" cy="136" rx="205" ry="78" fill="none" stroke="#fff0bd" stroke-opacity=".62" stroke-width="4"/>
+ <path d="M-150 90Q-140 -45 0 -70Q140 -45 150 90" fill="none" stroke="url(#gold)" stroke-width="24"/>
+ <path d="M-140 73Q-120 -25 0 -50Q120 -25 140 73" fill="none" stroke="#fff0c2" stroke-opacity=".7" stroke-width="3"/>
+ <g fill="url(#gem)" stroke="url(#gold)" stroke-width="7">
+  <path d="M0 -240 115 -150 0 -40 -115 -150Z"/>
+  <path d="M0 -240 0 -40 115 -150Z" fill="#d8e7df"/>
+  <path d="M0 -240 -115 -150 0 -40Z" fill="#fff"/>
+ </g>
+ <path d="M-115 -150H115M0 -240V-40M-115 -150 0 -150 115 -150" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="3"/>
+ <circle cx="-165" cy="7" r="13" fill="url(#gem)" stroke="url(#gold)" stroke-width="4"/>
+ <circle cx="165" cy="7" r="13" fill="url(#gem)" stroke="url(#gold)" stroke-width="4"/>
+</g>
+<g fill="none" stroke="#d9bd82" stroke-opacity=".55">
+ <path d="M58 55H842V1145H58Z" stroke-width="2"/>
+ <path d="M82 80H818V1120H82Z" stroke-opacity=".2"/>
+</g>
+<text x="450" y="180" fill="#f2dfb0" text-anchor="middle" font-family="Georgia,serif" font-size="26" letter-spacing="12">FOTIMAXON</text>
+<text x="450" y="222" fill="#d8bb7e" text-anchor="middle" font-family="Georgia,serif" font-size="18" letter-spacing="15">DIAMOND</text>
+<path d="M365 245H535" stroke="#d8bb7e" stroke-opacity=".7"/>
+</svg>
