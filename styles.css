@@ -18,3 +18,22 @@
   .brand-header{padding-bottom:19px}
   .brand-logo{width:min(235px,82%);max-height:180px}
 }
+
+
+/* ETERNAL GLOW photo refinement */
+.visual-panel:after{
+  content:none;
+  display:none;
+}
+.set-photo{
+  object-fit:cover;
+  object-position:center 50%;
+  background:#210a15;
+}
+@media(max-width:800px){
+  .visual-panel:after{content:none;display:none}
+  .set-photo{
+    object-fit:cover;
+    object-position:center 50%;
+  }
+}
