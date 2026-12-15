@@ -28,6 +28,15 @@
     const label = document.querySelector(`[data-phone-label="${key}"]`);
     if (label) label.textContent = phone || "Номер добавим после подтверждения";
   });
+
+  // Use the original, full-quality WebP file uploaded to the repository.
+  const productImage = document.querySelector('[data-image="product"]');
+  if (productImage) {
+    productImage.src = "assets/545274dc-a35e-41e3-a8e9-cc06f29725ce.webp";
+    productImage.alt = "Ювелирный комплект ETERNAL GLOW: браслет, колье, серьги и кольцо";
+    productImage.classList.add("image-ready");
+  }
+
   async function loadImageFromParts(name, partCount, selector, alt) {
     const image = document.querySelector(selector);
     if (!image) return;
@@ -51,12 +60,7 @@
   }
 
   loadImageFromParts(
-    "product", 5, '[data-image="product"]',
-    "Комплект ETERNAL GLOW — колье, серьги, кольцо и браслет"
-  );
-  loadImageFromParts(
     "logo", 2, '[data-image="logo"]',
     "Официальный логотип Fotimaxon Diamond"
   );
-
 })();
