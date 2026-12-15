@@ -37,3 +37,19 @@
     object-position:center 50%;
   }
 }
+
+
+/* Final ETERNAL GLOW composition: preserve full photo, remove inset frame */
+.visual-panel::after {
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
+}
+.visual-panel {
+  outline: 0 !important;
+}
+.set-photo {
+  object-fit: contain !important;
+  object-position: center center !important;
+  background: #210a15 !important;
+}
