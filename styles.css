@@ -53,3 +53,17 @@
   object-position: center center !important;
   background: #210a15 !important;
 }
+
+
+/* Official store location and map shortcuts */
+.store-location{display:flex;flex-direction:column;gap:7px}
+.location-row{min-height:58px}
+.location-icon svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.map-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.map-links a{min-height:30px;padding:6px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;background:rgba(255,255,255,.48);border:1px solid rgba(185,150,88,.22);border-radius:4px;color:#6f674f;font-size:9px;letter-spacing:.025em;text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.map-links a:hover{background:#fffdf8;border-color:rgba(185,150,88,.72);color:#183d31}
+.map-links a span{color:#a78955;font-size:12px}
+@media(max-width:800px){
+  .map-links{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .map-links a{min-height:34px;font-size:10px}
+}
